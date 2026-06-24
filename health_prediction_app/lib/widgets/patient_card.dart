@@ -23,22 +23,22 @@ class PatientCard extends StatelessWidget {
   /// - Blue: for default/unknown remarks
   Color _getRemarkColor() {
     final remark = patient.remarks?.toLowerCase() ?? '';
-    
+
     // Healthy status - green
     if (remark.contains('healthy')) {
       return Colors.green;
     }
-    
+
     // Risk status - red (highest priority for warnings)
     if (remark.contains('risk') || remark.contains('low')) {
       return Colors.red;
     }
-    
+
     // High values warning - orange
     if (remark.contains('high')) {
       return Colors.orange;
     }
-    
+
     // Default color
     return Colors.blue;
   }
@@ -247,7 +247,7 @@ class PatientCard extends StatelessWidget {
   /// - info: for other/unknown remarks
   IconData _getRemarkIcon() {
     final remark = patient.remarks?.toLowerCase() ?? '';
-    
+
     if (remark.contains('healthy')) {
       return Icons.check_circle;
     } else if (remark.contains('risk') || remark.contains('high')) {

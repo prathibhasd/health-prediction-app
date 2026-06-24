@@ -1,0 +1,52 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+*.app
+*.ipa
+*.exe
+*.zip
+*.zip.md5sum
+*.tar.gz
+*.tar.gz.md5sum
+
+# Android
+.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/.gradle/
+android/build/
+local.properties
+
+# iOS
+ios/Flutter/.last_build_id
+ios/Flutter/Flutter.framework/
+ios/Flutter/Flutter.podspec
+ios/Flutter/flutter_export_environment.sh
+ios/Pods/
+ios/.symlinks/
+
+# Web
+web/flutter_bootstrap.js
+web/flutter_service_worker.js
+
+# Generated files
+*.g.dart
+*.freezed.dart
+.packages
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# Misc
+*.log
+*.pyc
