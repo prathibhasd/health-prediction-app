@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find c:flutter_projectplasmagen2026flutter_applib -type d -name *service*)",
+      "Bash(find c:flutter_projectplasmagen2026flutter_applib -type f -name *.dart)",
+      "Bash(xargs grep:*)"
+    ]
+  }
+}

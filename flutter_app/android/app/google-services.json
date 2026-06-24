@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "176537056817",
+    "project_id": "plasmagen-2026",
+    "storage_bucket": "plasmagen-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:176537056817:android:bac71ca4d287a541ab8710",
+        "android_client_info": {
+          "package_name": "com.example.flutter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANk4j6OfyFnuywDrfpZ7I9a6CJ3FgBZL8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

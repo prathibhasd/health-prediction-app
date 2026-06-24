@@ -1,0 +1,64 @@
+# Environment Variables & Credentials
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Python Backend
+health_prediction_backend/.venv/
+health_prediction_backend/venv/
+health_prediction_backend/__pycache__/
+health_prediction_backend/*.pyc
+health_prediction_backend/dist/
+health_prediction_backend/build/
+health_prediction_backend/*.egg-info/
+health_prediction_backend/.pytest_cache/
+health_prediction_backend/.coverage
+health_prediction_backend/htmlcov/
+
+# Flutter Frontend
+health_prediction_app/build/
+health_prediction_app/.dart_tool/
+health_prediction_app/.flutter-plugins
+health_prediction_app/.flutter-plugins-dependencies
+health_prediction_app/.packages
+health_prediction_app/pubspec.lock
+health_prediction_app/.pub-cache/
+health_prediction_app/ios/Pods/
+health_prediction_app/ios/Podfile.lock
+health_prediction_app/.idea/
+health_prediction_app/*.iml
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+database/
+*.sql.bak
+
+# OS Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Backend uploads & temp files
+backend/uploads/
+backend/tmp/
+backend/scratch/
+
+# Logs
+*.log
+logs/
+
+# Dependencies
+node_modules/
