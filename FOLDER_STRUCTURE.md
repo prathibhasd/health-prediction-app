@@ -1,0 +1,77 @@
+Movie Discovery project structure
+
+lib/
+  core/
+    api/
+      dio_client.dart
+      api_constants.dart
+    theme/
+      app_theme.dart
+    router/
+      app_router.dart
+    constants/
+      app_constants.dart
+    utils/
+      network_exceptions.dart
+    di/
+      injection.dart
+  features/
+    splash/
+      presentation/
+        pages/
+          splash_page.dart
+        bloc/
+          splash_cubit.dart
+        widgets/
+          splash_logo.dart
+    home/
+      presentation/
+        pages/
+          home_page.dart
+        bloc/
+          home_bloc.dart
+        widgets/
+          movie_horizontal_list.dart
+      data/
+        models/
+          movie_model.dart
+        datasource/
+          movie_remote_datasource.dart
+        repository/
+          movie_repository_impl.dart
+      domain/
+        entities/
+          movie.dart
+        repository/
+          movie_repository.dart
+    search/
+      presentation/
+        pages/
+          search_page.dart
+        bloc/
+          search_cubit.dart
+    coming_soon/
+      presentation/
+        pages/
+          coming_soon_page.dart
+        bloc/
+          coming_soon_cubit.dart
+    downloads/
+      presentation/
+        pages/
+          downloads_page.dart
+    details/
+      presentation/
+        pages/
+          details_page.dart
+    profile/
+      presentation/
+        pages/
+          profile_page.dart
+  main.dart
+
+assets/
+  images/
+  mock/
+
+README.md

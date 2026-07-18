@@ -279,10 +279,12 @@ router.post('/', async (req, res) => {
           num_boxes, num_units, num_litres,
           other_transportation, transportation_name,
           transportation_contact_person, transportation_contact_number,
-          collection_warehouse_id, plan_time)
+          collection_warehouse_id, plan_time, approved_by, approved_at)
        VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,
                $11,$12,$13,$14,$15,$16,$17,$18,$19,$20,$21,
-               $22,$23,$24,$25,$26,$27,$28,$29,$30,$31,$32,$33,$34)
+               $22,$23,$24,$25,$26,$27,$28,$29,$30,$31,$32,$33,
+               CASE WHEN $6 = 'accepted' THEN $34 ELSE NULL END,
+               CASE WHEN $6 = 'accepted' THEN NOW() ELSE NULL END)
        RETURNING *`,
       [
         actualAgentId, currentUserId, bloodBankName, city || null, planDate,
@@ -295,7 +297,7 @@ router.post('/', async (req, res) => {
         numBoxes || 0, numUnits || 0, numLitres || 0,
         otherTransportation || false, transportationName || null,
         transportationContactPerson || null, transportationContactNumber || null,
-        collectionWarehouseId || null, planTime || null,
+        collectionWarehouseId || null, planTime || null, currentUserId,
       ]
     );
 
